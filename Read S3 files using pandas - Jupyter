@@ -1,0 +1,11 @@
+import pandas as pd
+
+# Example: Reading directly from S3 (in production)
+# users = pd.read_csv("s3://activedge-data/users.csv")
+# sessions = pd.read_csv("s3://activedge-data/workout_sessions.csv")
+
+# For your assignment (sandbox files):
+users = pd.read_csv("/mnt/data/early_release_users.csv")
+sessions = pd.read_csv("/mnt/data/early_release_workout_sessions.csv")
+
+users.head()
